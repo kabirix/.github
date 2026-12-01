@@ -10,4 +10,4 @@
 | [Kor](https://kor.azimulkabir.com) | Personal income tax for Bangladesh, offline, in English or Bangla. | Coming soon |
 | [Sotorko](https://sotorko.azimulkabir.com) | Checks suspicious messages and numbers, and explains scam signs in Bangla. | Closed testing |
 
-Website: [kabirix.azimulkabir.com](https://kabirix.azimulkabir.com) · Made by [Azimul Kabir](https://azimulkabir.com)
+Website: [kabirix.azimulkabir.com](https://kabirix.azimulkabir.com) · Made by [Azimul Kabir Apu](https://azimulkabir.com)
